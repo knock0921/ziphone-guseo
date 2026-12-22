@@ -2177,7 +2177,7 @@
             <p>아니요! <strong>6개월 유지 후</strong> 아래 최저 요금제까지는 위약금 없이 하향하실 수 있습니다.<br>
             • <strong>SKT</strong>: 109,000원 → <strong>45,000원</strong>까지 가능<br>
             • <strong>KT</strong>: 120,000원 → <strong>50,000원</strong>까지 가능<br>
-            • <strong>LG U+</strong>: 125,000원 → <strong>47,000원</strong>까지 가능<br>
+            • <strong>LG U+</strong>: 115,000원 → <strong>47,000원</strong>까지 가능<br>
             <span style="color:var(--red);font-weight:700;">※ 이 금액 미만으로 하향 시 통신사 위약금이 발생합니다.</span></p>
           </details>
           <details class="faq-item">
@@ -2317,7 +2317,7 @@
       ],
       'LGU+': [
         { id: 'lg_130', name: '플러스플랜 130 (무제한 · 130,000원)', price: 130000 },
-        { id: 'lg_125', name: '플러스플랜 125 (무제한 · 125,000원)', price: 125000 },
+        { id: 'lg_115', name: '플러스플랜115 (무제한 · 115,000원)', price: 115000 },
         { id: 'lg_115', name: '플러스플랜 115 (무제한 · 115,000원)', price: 115000 },
         { id: 'lg_105', name: '플러스플랜 105 (무제한 · 105,000원)', price: 105000 },
         { id: 'lg_95',  name: '플러스플랜 95 (무제한 · 95,000원)',   price: 95000 },
@@ -2370,7 +2370,7 @@
     const DEFAULT_PLAN = {
       'SKT':  { id: 'sk_109',    price: 109000 },
       'KT':   { id: 'kt_double', price: 120000 },
-      'LGU+': { id: 'lg_125',    price: 125000 }
+      'LGU+': { id: 'lg_115',    price: 115000 }
     };
     const MIN_DOWNGRADE_PLAN = { 'SKT': 45000, 'KT': 50000, 'LGU+': 47000 };
     function getInsPrice(carrier, modelId) {
@@ -2396,26 +2396,26 @@
     }
     const CARRIER_ADDONS = {
       'SKT': [
-        { id: 'sk_call3', name: '마이스마트콜3', monthly: 3500, priceLabel: '월 3,500원', periodLabel: 'M+1 (2개월 · 총 7,000원)', keepCost: 7000, skipFee: 30000, recommended: true },
-        { id: 'sk_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+1 (2개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'sk_call3', name: '마이스마트콜3', monthly: 3500, priceLabel: '월 3,500원', periodLabel: 'M+1 (당월+1개월 · 실 부담 7,000원)', keepCost: 7000, skipFee: 30000, recommended: true },
+        { id: 'sk_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: true },
         { id: 'sk_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
         { id: 'sk_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false }
       ],
       'KT': [
-        { id: 'kt_ess',   name: '필수팩', monthly: 9900, priceLabel: '월 9,900원', periodLabel: 'M+4 (5개월 · 총 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
-        { id: 'kt_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
-        { id: 'kt_qanda', name: '콴다 프리미엄', monthly: 18500, priceLabel: '월 18,500원', periodLabel: 'M+5 (6개월 · 총 111,000원)', keepCost: 111000, skipFee: 50000, recommended: false },
+        { id: 'kt_ess',   name: '필수팩', monthly: 9900, priceLabel: '월 9,900원', periodLabel: 'M+4 (당월+4개월 · 실 부담 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
+        { id: 'kt_qanda', name: '콴다프리미엄', monthly: 18500, priceLabel: '월 18,500원', periodLabel: 'M+5 (당월+5개월 · 실 부담 111,000원)', keepCost: 111000, skipFee: 50000, recommended: false },
+        { id: 'kt_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: true },
         { id: 'kt_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
         { id: 'kt_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'kt_wj',    name: '웅진 프리드', monthly: 0, priceLabel: '월 59,800원 (전액 캐쉬백)', periodLabel: '13회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+        { id: 'kt_boram', name: '보람85N', monthly: 0, priceLabel: '월 85,800원 (조건 확인)', periodLabel: 'KT M+12개월', keepCost: 0, skipFee: 100000, recommended: false }
       ],
       'LGU+': [
-        { id: 'lg_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
-        { id: 'lg_sam',   name: '교보문고SAM + 구글 원 패키지', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+3 (4개월 · 총 66,000원)', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'lg_vcol',  name: 'V컬러링 음악 감상 + 벨링 콘텐츠팩', monthly: 15400, priceLabel: '월 15,400원', periodLabel: 'M+3 (4개월 · 총 61,600원)', keepCost: 61600, skipFee: 50000, recommended: false },
+        { id: 'lg_sam',   name: '교보문고 sam+구글 원 패키지', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+3 (당월+3개월 · 실 부담 66,000원)', keepCost: 66000, skipFee: 50000, recommended: false },
+        { id: 'lg_vcol',  name: 'V컬러링 음악감상+벨링 콘텐츠팩', monthly: 15400, priceLabel: '월 15,400원', periodLabel: 'M+3 (당월+3개월 · 실 부담 61,600원)', keepCost: 61600, skipFee: 50000, recommended: false },
+        { id: 'lg_ins',   name: '휴대폰 보험 (기종별 파손)', monthly: 0, priceLabel: '기종별 상이', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: true },
         { id: 'lg_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
         { id: 'lg_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
-        { id: 'lg_sono',  name: '소노U라이프', monthly: 0, priceLabel: '월 88,000원 (전액 캐쉬백)', periodLabel: '19회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+        { id: 'lg_sono',  name: '소노U라이프', monthly: 0, priceLabel: '월 88,000원 (조건 확인)', periodLabel: 'LG M+19개월', keepCost: 0, skipFee: 100000, recommended: false }
       ]
     };
 
@@ -2556,7 +2556,7 @@
       cards: {
         'SKT':  { priceWon: -200000, mode: 'gongsi', planId: 'sk_109',    plan: 109000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('SKT'),  unavailable: false },
         'KT':   { priceWon: -650000, mode: 'gongsi', planId: 'kt_double', plan: 120000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('KT'),   unavailable: false },
-        'LGU+': { priceWon: -650000, mode: 'gongsi', planId: 'lg_125',    plan: 125000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('LGU+'), unavailable: false }
+        'LGU+': { priceWon: -650000, mode: 'gongsi', planId: 'lg_115',    plan: 115000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('LGU+'), unavailable: false }
       }
     };
     function populateCmpModels() {

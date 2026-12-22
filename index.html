@@ -32,9 +32,9 @@
 
       --yellow: #ffd600;
       --yellow-hover: #f5cb00;
-      --yellow-soft: #fffbe6;
+      --yellow-soft: #fff1f2;
       --yellow-border: #fda4af;
-      --amber-text: #854d0e;
+      --amber-text: #9f1239;
 
       --skt: #e11d48;
       --kt: #2563eb;
@@ -341,7 +341,7 @@
     .mini-btn:hover { background: var(--yellow-hover); }
 
     .notice-bar {
-      margin-top: 12px; background: var(--yellow-soft); border: 1px solid #f7e48f;
+      margin-top: 12px; background: var(--yellow-soft); border: 1px solid #fda4af;
       border-radius: var(--r-md); padding: 11px 14px; font-size: 13px; color: var(--amber-text);
       font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
     }
@@ -416,7 +416,7 @@
     .pill-mnp { background: var(--blue-bg); color: var(--blue); }
 
     .cmp-result {
-      background: var(--yellow-soft); border: 1.5px solid #f7e48f;
+      background: var(--yellow-soft); border: 1.5px solid #fda4af;
       border-radius: 15px; padding: 15px; margin-top: auto;
     }
     .cmp-monthly { font-size: 26px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; line-height: 1.18; }
@@ -465,7 +465,7 @@
     .r-row .v { font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
     .r-row.total { margin-top: 6px; padding-top: 13px; border-top: 1.5px dashed var(--yellow-border); font-size: 15.5px; }
     .r-row.total .k { color: var(--ink); font-weight: 800; }
-    .r-row.total .v { color: #b45309; font-size: 19px; }
+    .r-row.total .v { color: #be123c; font-size: 19px; }
     .receipt-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 15px; }
     .copy-box {
       margin-top: 12px; background: var(--surface-soft); border: 1px solid var(--line);
@@ -691,7 +691,7 @@
     .kids-carrier.lgu { background: var(--lg); }
     .kids-status {
       font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
-      background: var(--yellow-soft); color: #854d0e; border: 1px solid var(--yellow-border);
+      background: var(--yellow-soft); color: #9f1239; border: 1px solid var(--yellow-border);
       white-space: nowrap;
     }
     .kids-status.soon {
@@ -847,7 +847,7 @@
       --yellow: #ffd600;
       --yellow-hover: #ffdf33;
       --yellow-soft: #242117;
-      --yellow-border: rgba(255, 214, 0, 0.42);
+      --yellow-border: rgba(244, 63, 94, 0.42);
       --amber-text: #fda4af;
 
       --skt: #fb7185;
@@ -932,7 +932,7 @@
     }
     :root[data-theme="dark"] .addon-item:has(input:checked) {
       background: #262417 !important;
-      border-color: rgba(255, 214, 0, 0.42) !important;
+      border-color: rgba(244, 63, 94, 0.42) !important;
       color: var(--ink) !important;
     }
     :root[data-theme="dark"] .addon-item small,
@@ -1956,6 +1956,30 @@
       .store-select-wrap::after { right: 5px; font-size: 11px; }
     }
     .store-select option { color: #141518; background: #FFFFFF; font-weight: 700; }
+
+    /* === ROOT FIX: 구서점 모든 노란색 변수 -> 레드/로즈 (카톡 버튼 노랑만 유지!) === */
+    :root:not([data-theme="dark"]) {
+      --yellow: #E11D48 !important;
+      --yellow-hover: #BE123C !important;
+      --yellow-soft: #FFF1F2 !important;
+      --yellow-border: #FDA4AF !important;
+      --amber-text: #9F1239 !important;
+    }
+    :root[data-theme="dark"] {
+      --yellow: #F43F5E !important;
+      --yellow-hover: #E11D48 !important;
+      --yellow-soft: rgba(225, 29, 72, 0.14) !important;
+      --yellow-border: rgba(244, 63, 94, 0.45) !important;
+      --amber-text: #FDA4AF !important;
+    }
+    .btn-yellow, .mini-btn, .chip.active, .tab-btn.active {
+      color: #FFFFFF !important;
+    }
+    /* Kakao button stays bright Kakao Yellow! */
+    .fab-kakao, .mbar-kakao {
+      background: #FEE500 !important;
+      color: #191919 !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />

@@ -30,11 +30,11 @@
       --line: #e5e7eb;
       --line-soft: #f1f5f9;
 
-      --yellow: #ffd600;
-      --yellow-hover: #f5cb00;
+      --yellow: #be123c;
+      --yellow-hover: #9f1239;
       --yellow-soft: #fff1f2;
-      --yellow-border: #fda4af;
-      --amber-text: #9f1239;
+      --yellow-border: #fb7185;
+      --amber-text: #881337;
 
       --skt: #e11d48;
       --kt: #2563eb;
@@ -102,16 +102,16 @@
     .top-cta {
       background: var(--kakao); color: #191919;
       font-size: 13px; font-weight: 800; padding: 8px 15px; border-radius: 999px;
-      border: 1px solid #f2d900; white-space: nowrap;
+      border: 1px solid #be123c; white-space: nowrap;
       transition: transform 0.12s ease, background 0.15s ease;
     }
-    .top-cta:hover { background: #fbd800; }
+    .top-cta:hover { background: #9f1239; }
     .top-cta:active { transform: scale(0.97); }
 
     /* ================= Hero ================= */
     .hero {
       background: radial-gradient(circle at 18% 20%, #fff9db 0%, #fffdf2 46%, #ffffff 100%);
-      border-bottom: 1px solid #f4e8b0;
+      border-bottom: 1px solid #fda4af;
       padding: 26px 16px 28px;
     }
     @media (min-width: 900px) { .hero { padding: 38px 16px 38px; } }
@@ -165,7 +165,7 @@
 
     /* Hero Trust Card */
     .trust-card {
-      background: #ffffff; border: 1.5px solid #f3e6a2; border-radius: var(--r-xl);
+      background: #ffffff; border: 1.5px solid #fda4af; border-radius: var(--r-xl);
       padding: 20px; box-shadow: 0 10px 28px rgba(180, 130, 0, 0.06);
     }
     .trust-card h3 {
@@ -252,7 +252,7 @@
     .best-grid { display: grid; grid-template-columns: 1fr; gap: 11px; }
     @media (min-width: 720px) { .best-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
     .best-item {
-      background: #ffffff; border: 1.5px solid #f2e49a; border-radius: var(--r-lg);
+      background: #ffffff; border: 1.5px solid #fda4af; border-radius: var(--r-lg);
       padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
       box-shadow: var(--shadow-sm); cursor: pointer;
       transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
@@ -421,7 +421,7 @@
     }
     .cmp-monthly { font-size: 26px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; line-height: 1.18; }
     .cmp-sub { font-size: 12.5px; color: var(--muted); margin: 4px 0 10px; }
-    .cmp-mini-rows { display: grid; gap: 6px; font-size: 13px; border-top: 1px solid #f2e49a; padding-top: 9px; }
+    .cmp-mini-rows { display: grid; gap: 6px; font-size: 13px; border-top: 1px solid #fecdd3; padding-top: 9px; }
     .cmp-mini-row { display: flex; justify-content: space-between; gap: 8px; }
     .cmp-mini-row span:first-child { color: var(--muted); }
     .cmp-mini-row span:last-child { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); }
@@ -844,8 +844,8 @@
       --line: #2e323b;
       --line-soft: #252830;
 
-      --yellow: #ffd600;
-      --yellow-hover: #ffdf33;
+      --yellow: #be123c;
+      --yellow-hover: #e11d48;
       --yellow-soft: #242117;
       --yellow-border: rgba(244, 63, 94, 0.42);
       --amber-text: #fda4af;
@@ -2101,13 +2101,81 @@
       .store-dd-menu { min-width: 224px; border-radius: 18px; }
     }
     .btn-yellow { box-shadow: 0 6px 16px rgba(225, 29, 72, 0.24) !important; }
+  
+    /* === 구서점 딥 크림슨 레드 강화 (라이트 + 다크) === */
+    :root:not([data-theme="dark"]) .hero {
+      border-bottom-color: #fda4af !important;
+    }
+    :root:not([data-theme="dark"]) .trust-card {
+      border-color: #fb7185 !important;
+      box-shadow: 0 8px 24px rgba(190, 18, 60, 0.08) !important;
+    }
+    :root:not([data-theme="dark"]) .trust-card h3 {
+      color: #9f1239 !important;
+    }
+    :root:not([data-theme="dark"]) .trust-links a {
+      background: #fff1f2 !important;
+      border-color: #fda4af !important;
+      color: #9f1239 !important;
+    }
+    :root:not([data-theme="dark"]) .trust-links a:hover {
+      background: #ffe4e6 !important;
+      border-color: #f43f5e !important;
+    }
+    :root:not([data-theme="dark"]) .best-item {
+      border-color: #fda4af !important;
+    }
+    :root:not([data-theme="dark"]) .cmp-mini-rows {
+      border-top-color: #fecdd3 !important;
+    }
+    :root:not([data-theme="dark"]) .btn-yellow,
+    :root:not([data-theme="dark"]) .top-cta,
+    :root:not([data-theme="dark"]) .tab-btn.active {
+      background: #be123c !important;
+      border-color: #9f1239 !important;
+      color: #ffffff !important;
+    }
+    :root:not([data-theme="dark"]) .btn-yellow:hover,
+    :root:not([data-theme="dark"]) .top-cta:hover {
+      background: #9f1239 !important;
+    }
+    :root:not([data-theme="dark"]) .hl {
+      color: #be123c !important;
+      background-image: linear-gradient(transparent 62%, rgba(225, 29, 72, 0.24) 62%) !important;
+    }
+    :root[data-theme="dark"] .hero {
+      border-bottom-color: rgba(225, 29, 72, 0.35) !important;
+    }
+    :root[data-theme="dark"] .trust-card {
+      border-color: rgba(225, 29, 72, 0.55) !important;
+      box-shadow: 0 8px 24px rgba(190, 18, 60, 0.16) !important;
+    }
+    :root[data-theme="dark"] .trust-card h3 {
+      color: #fda4af !important;
+    }
+    :root[data-theme="dark"] .trust-links a {
+      background: rgba(190, 18, 60, 0.18) !important;
+      border-color: rgba(225, 29, 72, 0.5) !important;
+      color: #fecdd3 !important;
+    }
+    :root[data-theme="dark"] .btn-yellow,
+    :root[data-theme="dark"] .top-cta,
+    :root[data-theme="dark"] .tab-btn.active {
+      background: #be123c !important;
+      border-color: #e11d48 !important;
+      color: #ffffff !important;
+    }
+    :root[data-theme="dark"] .hl {
+      color: #fb7185 !important;
+      background-image: linear-gradient(transparent 72%, rgba(225, 29, 72, 0.45) 72%) !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="직폰 구서점" />
-  <meta name="theme-color" content="#FFD300" />
+  <meta name="theme-color" content="#BE123C" />
   <script>
     (function () {
       try {
@@ -3523,7 +3591,7 @@
       const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       btn.textContent = isDark ? '☀️ 라이트' : '🌙 다크';
       const m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.setAttribute('content', isDark ? '#121316' : '#FFD300');
+      if (m) m.setAttribute('content', isDark ? '#121316' : '#BE123C');
     }
     function toggleTheme() {
       const isDark = document.documentElement.getAttribute('data-theme') === 'dark';

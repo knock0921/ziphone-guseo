@@ -3333,9 +3333,9 @@
     const MIN_DOWNGRADE_PLAN = { 'SKT': 45000, 'KT': 50000, 'LGU+': 47000 };
     function getInsPrice(carrier, modelId) {
       const isFold = ['flip8', 'fold8', 'fold8u'].includes(modelId);
-      const isDuo = modelId === 'duo';
+      const isDuo = modelId === 'duo' || modelId === 'ipduo';
       const isIp18 = ['ip18p', 'ip18pm'].includes(modelId);
-      const isIphone = ['ip18p', 'ip18pm', 'duo', 'ip17', 'ip17a', 'ip17p'].includes(modelId);
+      const isIphone = ['ip18p', 'ip18pm', 'duo', 'ipduo', 'ip17', 'ip17a', 'ip17p'].includes(modelId);
       if (carrier === 'SKT') {
         if (isDuo) return 15200;
         if (isFold) return 9100;
@@ -3441,7 +3441,7 @@
     const MODEL_IMG = {
       s26: 'img/p-s26.jpg?v=2', s26p: 'img/p-s26p.jpg?v=2', s26u: 'img/p-s26u.jpg?v=2',
       flip8: 'img/p-flip8.jpg?v=3', fold8: 'img/p-fold8.jpg?v=3', fold8u: 'img/p-fold8u.jpg?v=3',
-      ip18p: 'img/p-ip18p.jpg?v=3', ip18pm: 'img/p-ip18pm.jpg?v=3', duo: 'img/p-duo.jpg?v=3',
+      ip18p: 'img/p-ip18p.jpg?v=3', ip18pm: 'img/p-ip18pm.jpg?v=3', duo: 'img/p-duo.jpg?v=3', ipduo: 'img/p-duo.jpg?v=3',
       ip17: 'img/p-ip17.jpg?v=3', ip17a: 'img/p-ip17a.jpg?v=3', ip17p: 'img/p-ip17p.jpg?v=3',
       s25: 'img/p-s25.jpg?v=2', s25p: 'img/p-s25p.jpg?v=2', s25u: 'img/p-s25u.jpg?v=2'
     };

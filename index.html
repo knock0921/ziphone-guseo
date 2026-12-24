@@ -2872,6 +2872,50 @@
       background: rgba(147, 51, 234, 0.18) !important; color: #d8b4fe !important; border-color: rgba(192, 132, 252, 0.5) !important;
     }
     /* === END USIM 선약 PILLS === */
+  
+    /* === CARRIER PILLS IN 비교·계산 & 인터넷·TV MATCH 유심 이동 === */
+    #cmpGrid .cmp-head .carrier-name,
+    #itvGrid .cmp-head .carrier-name {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 5px 13px !important;
+      border-radius: 999px !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: -0.01em !important;
+      line-height: 1.2 !important;
+      color: #ffffff !important;
+      gap: 0 !important;
+    }
+    #cmpGrid .cmp-head .carrier-name .dot,
+    #itvGrid .cmp-head .carrier-name .dot {
+      display: none !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.skt),
+    #itvGrid .cmp-head .carrier-name:has(.dot.skt),
+    #cmpGrid .cmp-card:nth-child(1) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(1) .cmp-head .carrier-name {
+      background: #e11d48 !important;
+      color: #ffffff !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.kt),
+    #itvGrid .cmp-head .carrier-name:has(.dot.kt),
+    #cmpGrid .cmp-card:nth-child(2) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(2) .cmp-head .carrier-name {
+      background: #2563eb !important;
+      color: #ffffff !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.lg),
+    #cmpGrid .cmp-head .carrier-name:has(.dot.lgu),
+    #itvGrid .cmp-head .carrier-name:has(.dot.lg),
+    #itvGrid .cmp-head .carrier-name:has(.dot.lgu),
+    #cmpGrid .cmp-card:nth-child(3) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(3) .cmp-head .carrier-name {
+      background: #9333ea !important;
+      color: #ffffff !important;
+    }
+    /* === END CARRIER PILLS === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
